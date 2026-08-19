@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+:root {
+  --bg: #f8f5f2;
+  --text: #2d2d2d;
+  --dark: #4a3f35;
+  --accent: #c08457;
+  --card: #fff;
+  --muted: #777;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  transition: 0.3s;
+}
+header {
+  background: var(--dark);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: 0.3s;
+}
+header.scrolled {
+  background: #2d2d2d;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+nav {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+  padding: 17px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand {
+  color: #f8f5f2;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 700;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+}
+nav a {
+  color: #f8f5f2;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent);
+}
+.theme-toggle {
+  width: auto;
+  padding: 8px 12px;
+  margin-left: 20px;
+  background: transparent;
+  color: #f8f5f2;
+  border: 1px solid rgba(248, 245, 242, 0.35);
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+}
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.hero {
+  text-align: center;
+  padding: 110px 20px 90px;
+}
+.eyebrow {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.hero h1 {
+  font-size: 52px;
+  color: var(--dark);
+  margin: 8px 0 15px;
+}
+.hero p:not(.eyebrow) {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+.btn,
+.read-more,
+button {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+}
+.btn:hover,
+button:hover {
+  background: var(--dark);
+}
+.content-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 70px auto;
+}
+.section-heading h2,
+.contact-section h2 {
+  color: var(--dark);
+  font-size: 34px;
+  margin-top: 4px;
+}
+.search-box {
+  max-width: 500px;
+  margin: 30px 0;
+}
+.search-box label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.search-box input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  outline: none;
+}
+.search-box input:focus,
+input:focus,
+textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(192, 132, 87, 0.15);
+}
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+.blog-card {
+  background: var(--card);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+.blog-card:hover {
+  transform: translateY(-7px);
+}
+.blog-card img {
+  width: 100%;
+  height: 210px;
+  display: block;
+  object-fit: cover;
+}
+.blog-content {
+  padding: 23px;
+}
+.date {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 6px 0 12px;
+}
+.blog-content h3 {
+  color: var(--dark);
+  font-size: 21px;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+.read-more {
+  display: inline-block;
+  padding: 9px 16px;
+  margin-top: 15px;
+}
+.read-more:hover {
+  background: var(--dark);
+}
+.no-results {
+  text-align: center;
+  margin-top: 25px;
+  color: var(--muted);
+}
+.contact-section {
+  max-width: 650px;
+}
+.contact-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+form {
+  max-width: 500px;
+  margin: auto;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  background: var(--card);
+  color: var(--text);
+}
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+.error {
+  display: block;
+  min-height: 20px;
+  margin-top: 3px;
+  color: #d33;
+  font-size: 13px;
+}
+.invalid {
+  border-color: #d33 !important;
+}
+.success-message {
+  text-align: center;
+  color: #228b22;
+  font-weight: 600;
+  margin-top: 12px;
+  min-height: 24px;
+}
+.post {
+  width: 90%;
+  max-width: 850px;
+  margin: 65px auto 90px;
+}
+.back-link {
+  display: inline-block;
+  color: var(--accent);
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+.post h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: var(--dark);
+  margin: 8px 0;
+}
+.featured-image {
+  width: 100%;
+  max-height: 430px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin: 25px 0 35px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+.post-content {
+  max-width: 760px;
+  margin: auto;
+}
+.post-content .lead {
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+.post-content h2 {
+  font-size: 28px;
+  color: var(--dark);
+  margin: 30px 0 8px;
+}
+footer {
+  background: var(--dark);
+  color: #f8f5f2;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+body.dark-mode {
+  --bg: #1f1f1f;
+  --text: #eeeeee;
+  --dark: #111;
+  --card: #2b2b2b;
+  --muted: #aaa;
+}
+body.dark-mode .hero h1,
+body.dark-mode .section-heading h2,
+body.dark-mode .contact-section h2,
+body.dark-mode .blog-content h3,
+body.dark-mode .post h1,
+body.dark-mode .post-content h2 {
+  color: var(--accent);
+}
+body.dark-mode header,
+body.dark-mode footer {
+  background: #111;
+}
+body.dark-mode .search-box input,
+body.dark-mode input,
+body.dark-mode textarea {
+  border-color: #555;
+}
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .nav-actions {
+    flex-direction: column;
+  }
+  nav ul {
+    gap: 18px;
+  }
+  .theme-toggle {
+    margin: 10px 0 0;
+  }
+  .hero {
+    padding: 80px 20px;
+  }
+  .hero h1 {
+    font-size: 38px;
+  }
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+  .post h1 {
+    font-size: 36px;
+  }
+  .content-section {
+    margin: 50px auto;
+  }
+}

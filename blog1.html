@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="HTML provides structure while CSS controls presentation. Together they form the foundation of almost every modern website.">
+  <title>Building a Strong Front-End Foundation | Manjeet's Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="navbar">
+    <nav><a class="brand" href="index.html">Manjeet's Blog</a>
+      <div class="nav-actions">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="index.html#blog">Blog</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul><button class="theme-toggle" id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <article class="post"><a class="back-link" href="index.html#blog">← Back to Blog</a>
+      <p class="eyebrow">FRONT-END DEVELOPMENT</p>
+      <h1>Building a Strong Front-End Foundation</h1>
+      <p class="date">Published on Aug 10, 2026</p><img class="featured-image" src="blog1.svg"
+        alt="Illustration representing HTML and CSS web development">
+      <div class="post-content">
+        <p class="lead">HTML provides structure while CSS controls presentation. Together they form the foundation of
+          almost every modern website.</p>
+        <h2>Start with Semantic HTML</h2>
+        <p>Use meaningful elements such as header, nav, main, section, article and footer. Clear structure improves
+          readability and accessibility.</p>
+        <h2>Create Consistent CSS</h2>
+        <p>Keep spacing, typography, colors and reusable components consistent. A small design system makes a website
+          easier to maintain.</p>
+        <h2>Build Mobile-Friendly Pages</h2>
+        <p>Use flexible widths, CSS Flexbox or Grid, and media queries so layouts adapt smoothly to smaller screens.</p>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <p>© 2026 Manjeet's Blog. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

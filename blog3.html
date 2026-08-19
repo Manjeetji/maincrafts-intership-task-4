@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="JavaScript brings a static page to life by responding to user actions and changing the document through the DOM.">
+  <title>JavaScript for Interactive Websites | Manjeet's Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="navbar">
+    <nav><a class="brand" href="index.html">Manjeet's Blog</a>
+      <div class="nav-actions">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="index.html#blog">Blog</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul><button class="theme-toggle" id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <article class="post"><a class="back-link" href="index.html#blog">← Back to Blog</a>
+      <p class="eyebrow">FRONT-END DEVELOPMENT</p>
+      <h1>JavaScript for Interactive Websites</h1>
+      <p class="date">Published on Aug 5, 2026</p><img class="featured-image" src="blog3.svg"
+        alt="Illustration representing JavaScript programming">
+      <div class="post-content">
+        <p class="lead">JavaScript brings a static page to life by responding to user actions and changing the document
+          through the DOM.</p>
+        <h2>Work with the DOM</h2>
+        <p>JavaScript can select elements, change classes, update content and respond to events such as clicks,
+          scrolling and form submission.</p>
+        <h2>Validate Forms</h2>
+        <p>Client-side validation can provide immediate feedback when required fields are empty or an email format is
+          invalid.</p>
+        <h2>Save User Preferences</h2>
+        <p>LocalStorage can preserve simple preferences such as a dark mode setting between visits.</p>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <p>© 2026 Manjeet's Blog. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
